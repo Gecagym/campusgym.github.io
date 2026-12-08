@@ -3,7 +3,7 @@
    Leave a link empty ("") and the site uses its built-in content for that tab. */
 window.GYM_CONFIG = {
   sheetUrls: {
-    settings: "",
+    settings: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRTOzF1RknSBR_PeoUolSwarSyY4KQ53wRu93TNCM14KW5dzDEHUkNXgZEBGeRyLw/pub?gid=1060044074&single=true&output=csv",
     levels: "",
     exercises: "",
     dietPlans: "",
