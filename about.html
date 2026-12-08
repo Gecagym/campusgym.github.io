@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>About and privacy | College Gym</title>
+<meta name="description" content="Who built this site, what it saves on your phone, and how your privacy is protected.">
+<meta name="theme-color" content="#131315">
+<link rel="canonical" href="https://YOUR-USERNAME.github.io/gym-site/about.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="College Gym">
+<meta property="og:title" content="About and privacy | College Gym">
+<meta property="og:description" content="Who built this site, what it saves on your phone, and how your privacy is protected.">
+<meta property="og:url" content="https://YOUR-USERNAME.github.io/gym-site/about.html">
+<meta property="og:image" content="https://YOUR-USERNAME.github.io/gym-site/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A barbell loaded with red and steel plates and the words No excuses, just reps.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<!-- fonts:start -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Hind:wght@400;500;600;700&display=swap">
+<!-- fonts:end -->
+<link rel="stylesheet" href="css/style.css?v=1">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="app">
+<header class="hero">
+  <div class="topbar"><a class="pill-back" href="index.html">Back</a><div class="chips"><span class="chip"><b id="chip-streak">0</b>day streak</span><span class="chip"><b id="chip-xp">0</b>XP</span></div></div>
+  <h1 class="title-skew">About</h1>
+  <p class="hero-sub" id="about-gym" hidden></p>
+</header>
+<main id="main">
+  <noscript><p class="nojs">This site needs JavaScript to show the exercises and save your progress. Please turn it on in your browser.</p></noscript>
+  <div class="prose">
+    <section>
+      <h2>This site</h2>
+      <p>A free site for our college gym. It has simple machine workouts, a BMI check and a diet plan for a hostel student. It is for men who train at the gym.</p>
+      <p id="about-by" hidden></p>
+    </section>
+    <section>
+      <h2>Health notice</h2>
+      <p>Everything here is general guidance. It is not medical advice. If you feel pain, dizziness or chest tightness, stop and see a doctor. Talk to a doctor before big changes to food or exercise, especially if you have a health condition.</p>
+    </section>
+    <section id="privacy">
+      <h2>Privacy</h2>
+      <p>This is a plain summary, not legal advice.</p>
+      <ul>
+        <li>There are no accounts, and the site does not ask for your name, phone number or email.</li>
+        <li>The site does not set cookies.</li>
+        <li>Your XP, streak and ticked exercises are saved only on this phone, in your browser's storage. Nobody else can see them, and they do not move to another phone.</li>
+        <li>The numbers you type in the BMI check are not saved.</li>
+        <li data-if-counter hidden>Visits are counted with GoatCounter, which counts page views without cookies and without tracking you across sites.</li>
+        <li data-google-fonts-note>The fonts load from Google Fonts, so Google can see your internet address, like on most websites.</li>
+        <li>The site is hosted on GitHub Pages, which may keep ordinary server logs under its own policy.</li>
+        <li>Exercise videos open on other sites, such as YouTube, which have their own policies.</li>
+      </ul>
+      <p><button type="button" class="btn-small" id="clear-btn">Clear my saved progress</button></p>
+      <p id="clear-msg" aria-live="polite"></p>
+    </section>
+    <section>
+      <h2>Support</h2>
+      <p>The site is free. If it helps you, you can <a class="inline" href="index.html#support">chip in with UPI</a>. No pressure.</p>
+      <p><a class="btn-wa" data-whatsapp hidden>Join the gym WhatsApp group</a></p>
+    </section>
+  </div>
+</main>
+<footer class="foot">
+  <p data-made-by hidden></p>
+  <small data-disclaimer>General guidance only. Not medical advice.</small>
+  <nav class="foot-links" aria-label="Footer"><a href="index.html">Home</a><a href="about.html">About and privacy</a></nav>
+</footer>
+</div>
+<script src="js/defaults.js?v=1"></script>
+<script src="js/config.js?v=1"></script>
+<script src="js/core.js?v=1"></script>
+<script src="js/about.js?v=1"></script>
+</body>
+</html>

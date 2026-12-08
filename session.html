@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Workout session | College Gym</title>
+<meta name="description" content="Tick off each exercise, earn XP and keep your streak. Machine workouts for beginners.">
+<meta name="theme-color" content="#131315">
+<link rel="canonical" href="https://YOUR-USERNAME.github.io/gym-site/session.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="College Gym">
+<meta property="og:title" content="Workout session | College Gym">
+<meta property="og:description" content="Tick off each exercise, earn XP and keep your streak. Machine workouts for beginners.">
+<meta property="og:url" content="https://YOUR-USERNAME.github.io/gym-site/session.html">
+<meta property="og:image" content="https://YOUR-USERNAME.github.io/gym-site/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A barbell loaded with red and steel plates and the words No excuses, just reps.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<!-- fonts:start -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Hind:wght@400;500;600;700&display=swap">
+<!-- fonts:end -->
+<link rel="stylesheet" href="css/style.css?v=1">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="app">
+<header class="hero">
+  <div class="topbar"><a class="pill-back" href="levels.html">Back</a><div class="chips"><span class="chip"><b id="chip-streak">0</b>day streak</span><span class="chip"><b id="chip-xp">0</b>XP</span></div></div>
+  <h1 class="title-skew" id="s-title">Workout</h1>
+  <p class="session-meta"><span class="count-pill" id="s-count" aria-live="polite">0 of 0 done</span><span id="s-sub"></span></p>
+</header>
+<main id="main">
+  <noscript><p class="nojs">This site needs JavaScript to show the exercises and save your progress. Please turn it on in your browser.</p></noscript>
+  <div class="day-tabs" id="day-tabs" role="group" aria-label="Choose a day" hidden></div>
+  <div id="s-body"></div>
+  <div class="session-foot" id="s-foot"><button type="button" class="btn-small" id="reset">Reset today</button></div>
+</main>
+<footer class="foot">
+  <p data-made-by hidden></p>
+  <small data-disclaimer>General guidance only. Not medical advice.</small>
+  <nav class="foot-links" aria-label="Footer"><a href="index.html">Home</a><a href="about.html">About and privacy</a></nav>
+</footer>
+</div>
+<div class="done-overlay" id="done" role="dialog" aria-modal="true" aria-labelledby="done-title" hidden>
+  <div class="done-ring">
+    <svg width="200" height="200" viewBox="0 0 200 200" aria-hidden="true">
+      <circle cx="100" cy="100" r="84" fill="none" stroke="#2A2C30" stroke-width="18"/>
+      <circle class="ring" cx="100" cy="100" r="84" fill="none" stroke="#E01E37" stroke-width="18" stroke-linecap="round"/>
+      <path class="tick" d="M62 104 L90 130 L142 74" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+  <div class="done-title"><h2 id="done-title">Session completed</h2><p id="done-sub"></p></div>
+  <div class="done-chips">
+    <span class="chip"><b id="done-xp">+0</b>XP</span>
+    <span class="chip"><b id="done-streak">0</b>day streak</span>
+  </div>
+  <button type="button" class="btn-red done-btn" id="done-btn">Done</button>
+  <a class="done-support" href="index.html#support">Liked it? Help keep the site free</a>
+</div>
+<script src="js/defaults.js?v=1"></script>
+<script src="js/config.js?v=1"></script>
+<script src="js/core.js?v=1"></script>
+<script src="js/session.js?v=1"></script>
+</body>
+</html>

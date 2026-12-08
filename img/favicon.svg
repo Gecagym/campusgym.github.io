@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Gym</title>
+  <defs>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5F7F9"/><stop offset=".48" stop-color="#C9CED4"/><stop offset=".52" stop-color="#A9AFB6"/><stop offset="1" stop-color="#DDE0E4"/></linearGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF5A70"/><stop offset=".48" stop-color="#E01E37"/><stop offset=".52" stop-color="#C5152D"/><stop offset="1" stop-color="#E5334B"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="104" fill="#131315"/>
+  <rect x="60" y="238" width="392" height="36" rx="10" fill="url(#s)"/>
+  <rect x="96" y="150" width="62" height="212" rx="14" fill="url(#s)"/>
+  <rect x="354" y="150" width="62" height="212" rx="14" fill="url(#s)"/>
+  <rect x="166" y="178" width="44" height="156" rx="12" fill="url(#r)"/>
+  <rect x="302" y="178" width="44" height="156" rx="12" fill="url(#r)"/>
+</svg>

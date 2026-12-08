@@ -1,0 +1,10 @@
+/* Used only if you run:  python3 tools/set-site.py --self-host-fonts
+   Put these font files in the fonts/ folder (see README, "Self-host the fonts"). */
+@font-face {
+  font-family: 'Big Shoulders Display'; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url('../fonts/BigShouldersDisplay.ttf') format('truetype');
+}
+@font-face { font-family: 'Hind'; font-style: normal; font-weight: 400; font-display: swap; src: url('../fonts/Hind-Regular.ttf') format('truetype'); }
+@font-face { font-family: 'Hind'; font-style: normal; font-weight: 500; font-display: swap; src: url('../fonts/Hind-Medium.ttf') format('truetype'); }
+@font-face { font-family: 'Hind'; font-style: normal; font-weight: 600; font-display: swap; src: url('../fonts/Hind-SemiBold.ttf') format('truetype'); }
+@font-face { font-family: 'Hind'; font-style: normal; font-weight: 700; font-display: swap; src: url('../fonts/Hind-Bold.ttf') format('truetype'); }
