@@ -5,7 +5,7 @@ window.GYM_CONFIG = {
   sheetUrls: {
     settings: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRTOzF1RknSBR_PeoUolSwarSyY4KQ53wRu93TNCM14KW5dzDEHUkNXgZEBGeRyLw/pub?gid=1060044074&single=true&output=csv",
     levels: "",
-    exercises: "",
+    exercises: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRTOzF1RknSBR_PeoUolSwarSyY4KQ53wRu93TNCM14KW5dzDEHUkNXgZEBGeRyLw/pub?gid=401017827&single=true&output=csv",
     dietPlans: "",
     dietMeals: ""
   },
