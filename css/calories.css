@@ -1,0 +1,30 @@
+/* Daily calories block on the BMI page. Loaded by js/bmi.js. Uses the colours from style.css. */
+.cal { margin: 26px 0 0; padding: 0 18px; }
+.cal h2 { margin: 0; font-family: var(--font-display); font-weight: 900; font-size: 36px; line-height: 1; transform: skewX(-8deg); transform-origin: left; }
+.cal-sub { margin: 6px 0 0; font-size: 14px; line-height: 1.4; color: var(--text-muted); }
+.cal .bmi-inputs { margin: 14px 0 0; }
+.act-list { margin: 12px 0 0; display: flex; flex-direction: column; gap: 8px; }
+.act {
+  min-height: 56px; padding: 8px 16px; border: 0; border-radius: 16px; text-align: left;
+  display: flex; flex-direction: column; justify-content: center; gap: 1px;
+  background: #F3F4F6; color: var(--ink); font-family: inherit;
+}
+.act b { font-family: var(--font-display); font-weight: 900; font-size: 22px; line-height: 1.05; }
+.act span { font-size: 13px; line-height: 1.3; color: #5A5D63; }
+.act[aria-pressed="true"] { background: var(--red-grad); color: #FFFFFF; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5), 0 3px 0 var(--red-deep); }
+.act[aria-pressed="true"] span { color: #FFFFFF; }
+.act:active { transform: translateY(2px); }
+.cal-card { margin: 16px 0 0; padding: 4px 16px; border-radius: 22px; background: var(--charcoal); background-image: var(--stripes); color: #FFFFFF; }
+.cal-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 0; border-top: 1px solid #3A3D42; }
+.cal-row:first-child { border-top: 0; }
+.cal-label { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.cal-label b { font-size: 15px; font-weight: 700; line-height: 1.25; }
+.cal-label span { font-size: 13px; line-height: 1.3; color: #B9BCC2; }
+.cal-val { flex: none; display: flex; align-items: baseline; gap: 5px; }
+.cal-num { font-family: var(--font-display); font-weight: 900; font-size: 40px; line-height: 1; }
+.cal-val small { font-size: 13px; font-weight: 600; color: #B9BCC2; }
+.cal-row--keep .cal-num { color: var(--red-light); }
+.cal-msg { margin: 10px 0 0; min-height: 0; font-size: 14px; line-height: 1.4; color: #2B2D31; }
+.cal-msg:empty { display: none; }
+.cal-fine { margin: 12px 0 0; text-align: left; }
+@media (max-width: 350px) { .cal-num { font-size: 34px; } .cal-label b { font-size: 14px; } }
