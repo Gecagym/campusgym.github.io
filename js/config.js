@@ -7,7 +7,7 @@ window.GYM_CONFIG = {
     levels: "",
     exercises: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRTOzF1RknSBR_PeoUolSwarSyY4KQ53wRu93TNCM14KW5dzDEHUkNXgZEBGeRyLw/pub?gid=401017827&single=true&output=csv",
     dietPlans: "",
-    dietMeals: ""
+    dietMeals: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRTOzF1RknSBR_PeoUolSwarSyY4KQ53wRu93TNCM14KW5dzDEHUkNXgZEBGeRyLw/pub?gid=761522212&single=true&output=csv"
   },
   /* GoatCounter visitor counter. Example: "https://yourcode.goatcounter.com/count"
      Leave empty to switch the counter off. */
